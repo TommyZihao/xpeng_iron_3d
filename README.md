@@ -1,4 +1,4 @@
-同济子豪兄硬核拆解小鹏IRON机器人
+同济子豪兄硬核拆解小鹏IRON人形机器人
 
 视频：https://www.bilibili.com/video/BV13RCuzzEN6
 
